@@ -6,6 +6,7 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 - View all available extracurricular activities
 - Sign up for activities
+- Persist activity data and registrations in SQLite across restarts
 
 ## Getting Started
 
@@ -15,7 +16,7 @@ A super simple FastAPI application that allows students to view and sign up for 
    pip install fastapi uvicorn
    ```
 
-2. Run the application:
+2. Run the application from the `src` folder:
 
    ```
    python app.py
